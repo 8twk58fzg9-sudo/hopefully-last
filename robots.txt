@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /admin_2.html
+Disallow: /supabase/
+Disallow: /*.sql$
+Disallow: /SECURITY.md
+Sitemap: https://computrax.sk/sitemap.xml
